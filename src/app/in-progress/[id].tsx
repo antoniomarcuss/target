@@ -1,14 +1,30 @@
 import { router, useLocalSearchParams } from "expo-router";
-import { Button, Text, View } from "react-native";
+import { Text, View } from "react-native";
+import { PageHeader } from "../componentes/PageHeader";
+import { Button } from "../componentes/Button";
+import { Progress } from "../componentes/Progress";
+
+const details = {
+  current: "R$ 580.00",
+  target: "R$ 1790.00",
+  percentage: 50,
+};
 
 export default function InProgress() {
   const params = useLocalSearchParams<{ id: string }>();
 
   return (
-    <View className="flex justify-center items-center min-h-full">
-      <Text>ID : {params.id}</Text>
+    <View className="flex flex-col justify-between min-h-full  container">
+      <PageHeader
+        title={"Apple Watch"}
+        rightButton={{
+          icon: "edit",
+          onPress: () => console.log("clicou"),
+        }}
+      />
 
-      <Button title="Voltar" onPress={() => router.back()} />
+      <Progress data={details} />
+      <Button title="Nova transação" onPress={() => router.back()} />
     </View>
   );
 }

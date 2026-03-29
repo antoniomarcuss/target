@@ -1,34 +1,30 @@
+const { colors } = require("./src/theme/colors");
+const { fontFamily } = require("./src/theme/fonts");
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./app/**/*.{js,jsx,ts,tsx}", "./src/**/*.{js,jsx,ts,tsx}", "./components/**/*.{js,jsx,ts,tsx}"],
+  content: [
+    "./app/**/*.{js,jsx,ts,tsx}",
+    "./src/**/*.{js,jsx,ts,tsx}",
+    "./components/**/*.{js,jsx,ts,tsx}",
+  ],
   presets: [require("nativewind/preset")],
   theme: {
     extend: {
-      colors: {
-        blue: {
-          100: "#d8ddfc",
-          200: "#b1bbf9",
-          300: "#8DA2EB",
-          400: "#53569C",
-          500: "#3d44cd",
-          800: "#1F2267",
-        },
-        gray: {
-          100: "#f1f5f5",
-          200: "#e9ecef",
-          300: "#dee2e6",
-          400: "#ced4da",
-          500: "#6c757d",
-          600: "#767680",
-        },
-        green: {
-          500: "#4AE124",
-        },
-        red: {
-          400: "#FF6767",
-        },
-        white: "#ffffff",
-        black: "#000000",
+      colors,
+      fontFamily: {
+        regular: [fontFamily.regular],
+        medium: [fontFamily.medium],
+        bold: [fontFamily.bold],
+      },
+      spacing: {
+        container: "24px",
+      },
+      width: {
+        container: "calc(100% - 48px)",
+      },
+      fontSize: {
+        label: ["12px"],
       },
     },
   },
