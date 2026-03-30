@@ -12,8 +12,7 @@ export function InputCurrency({ label, ...rest }: Props) {
     <View>
       <Text className="label">{label}</Text>
       <Input
-        className="font-medium text-[16px] border border-gray-200 border-t-0 border-r-0 border-l-0 border-b-2 mb-4 pb-3"
-        prefix="R$ "
+        className="label text-[16px] border border-gray-200 border-t-0 border-r-0 border-l-0 border-b-2 mb-4 pb-3 "
         delimiter="."
         separator=","
         precision={2}

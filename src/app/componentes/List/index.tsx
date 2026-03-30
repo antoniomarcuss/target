@@ -25,7 +25,7 @@ export function List<T>({
 }: Props<T>) {
   return (
     <View style={[containerStyle]} className=" mt-4">
-      <Text className="font-bold text-xl mb-4">{title}</Text>
+      <Text className="font-medium text-xl mb-4">{title}</Text>
       <Separator color={colors.gray["400"]} />
       <FlatList
         data={data}
@@ -33,7 +33,7 @@ export function List<T>({
         {...rest}
         showsVerticalScrollIndicator={false}
         ListEmptyComponent={() => (
-          <Text className="text-center text-gray-500 font-medium">
+          <Text className="text-center text-gray-500 flex mt-3 font-medium">
             {empetyMessage}
           </Text>
         )}

@@ -10,7 +10,7 @@ export function Input({ label, ...rest }: Props) {
     <View>
       <Text className="label">{label}</Text>
       <TextInput
-        className="font-medium text-[16px] border border-gray-200 border-t-0 border-r-0 border-l-0  border-b-2 mb-4 pb-3"
+        className=" label text-[16px] border border-gray-200 border-t-0 border-r-0 border-l-0  border-b-2 mb-4 pb-3"
         placeholderTextColor={colors.gray[400]}
         {...rest}
       />

@@ -1,5 +1,5 @@
 import { router } from "expo-router";
-import { Text, View } from "react-native";
+import { View } from "react-native";
 import { Button } from "./componentes/Button";
 import { PageHeader } from "./componentes/PageHeader";
 import { Input } from "./componentes/Input";
@@ -19,7 +19,7 @@ export default function Target() {
             placeholder="Ex: Viagem para praia, Apple Watch"
           />
 
-          <InputCurrency label="Valor alvo" value={243375.75} />
+          <InputCurrency label="Valor alvo (R$)" value={243375.75} />
 
           <Button title="Salvar" onPress={() => router.back()} />
         </View>
